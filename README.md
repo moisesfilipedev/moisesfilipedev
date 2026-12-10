@@ -28,7 +28,7 @@ Estudante de Desenvolvimento de Sistemas do COTUCA/UNICAMP. Busco desenvolver so
 
 | Repository | Description |
 | --- | --- |
-| [Cisco Python Essentials](https://github.com/moisesfilipedev/cisco-python-essentials) | Personal study repository for Python fundamentals; exercises not yet published |
+| [Cisco Python Essentials](https://github.com/moisesfilipedev/cisco-python-essentials) | Structured Python study repository with module templates and contribution guidelines; exercises not yet published |
 
 This portfolio is being rebuilt. Projects will be added as they become ready to share, with clear documentation, setup instructions and reproducible examples.
 
