@@ -1,44 +1,46 @@
-# Hi, I'm Moisés Filipe 👋
+# Moisés Filipe | Software Development
 
-Systems Development student at COTUCA/UNICAMP, focused on building a strong foundation in software engineering and full-stack development.
+**Systems Development student · COTUCA / UNICAMP**  
+Full-stack development · Software engineering · Applied AI
 
-## About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/moisés-filipe-telis-de-lima-568412297)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github)](https://github.com/moisesfilipedev?tab=repositories)
 
-- 🎓 Systems Development student at COTUCA/UNICAMP
-- 💻 Interested in Software Engineering, Full-Stack Development and AI
-- 🌱 Currently improving my skills in Java, Python and web development
-- 🔧 Experience with IT infrastructure, networking and technical support
-- 🔬 Former PIBIC-EM/CNPq research student at UNICAMP
-- 📍 Campinas, São Paulo, Brazil
+## About me
 
-## Tech Stack
+Systems Development student based in Campinas, Brazil, with interests in software engineering, full-stack development and artificial intelligence. My background includes IT infrastructure, networking, technical support and scientific initiation research at UNICAMP (PIBIC-EM/CNPq).
 
-**Languages**
-Java • Python • JavaScript • SQL • HTML • CSS
+## Sobre mim
 
-**Development**
-React • Node.js • Spring Boot
+Estudante de Desenvolvimento de Sistemas do COTUCA/UNICAMP. Busco desenvolver soluções úteis, bem documentadas e testáveis, unindo fundamentos de computação, desenvolvimento web e aprendizado contínuo.
 
-**Tools & Technologies**
-Git • GitHub • Docker • Postman • Figma
+## Technical toolkit
 
-**Cloud**
-AWS • Google Cloud
+| Area | Technologies and interests |
+| --- | --- |
+| Programming | Java · Python · JavaScript · SQL |
+| Web | HTML · CSS · React · Node.js |
+| Tools | Git · GitHub · Docker · Postman |
+| Infrastructure | Networking · Technical support |
+| Learning interests | Spring Boot · Cloud computing · Artificial intelligence |
 
-## Featured Projects
+## Portfolio
 
-🚀 Projects coming soon.
+| Repository | Description |
+| --- | --- |
+| [Cisco Python Essentials](https://github.com/moisesfilipedev/cisco-python-essentials) | Personal study repository for Python fundamentals; exercises not yet published |
 
-I'm currently rebuilding and organizing my GitHub portfolio with projects focused on software development, web technologies and AI.
+This portfolio is being rebuilt. Projects will be added as they become ready to share, with clear documentation, setup instructions and reproducible examples.
 
-## Currently Learning
+## Learning roadmap
 
-- Software Engineering
-- Java & Spring Boot
-- Full-Stack Development
-- Artificial Intelligence
-- Cloud Computing
+- Build and document practical full-stack applications.
+- Deepen backend development, databases and software architecture.
+- Practice automated testing and continuous integration.
+- Explore cloud deployment and applied artificial intelligence.
 
-## Connect with Me
+## Contact
 
-💼 LinkedIn: [Moisés Filipe](https://www.linkedin.com/in/moisés-filipe-telis-de-lima-568412297)
+[LinkedIn](https://www.linkedin.com/in/moisés-filipe-telis-de-lima-568412297) · [Repositories](https://github.com/moisesfilipedev?tab=repositories)
+
+*Open to learning, collaboration and software development opportunities.*
